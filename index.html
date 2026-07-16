@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5M Perfumaria</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <!-- Top bar with differentials (Marquee) -->
+        <div class="top-bar marquee-container">
+            <div class="marquee-content top-marquee-content">
+                <span>FRETE GRÁTIS NAS COMPRAS ACIMA DE R$ 399,00 <i class="fa-solid fa-star-of-life"></i></span>
+                <span>PARCELAMENTO EM ATÉ 10X SEM JUROS <i class="fa-solid fa-star-of-life"></i></span>
+                <span>DESCONTOS NO PIX <i class="fa-solid fa-star-of-life"></i></span>
+                <span>LOJA 100% SEGURA <i class="fa-solid fa-star-of-life"></i></span>
+                <span>ATENDIMENTO VIA WHATSAPP <i class="fa-solid fa-star-of-life"></i></span>
+                <span>FRETE GRÁTIS NAS COMPRAS ACIMA DE R$ 399,00 <i class="fa-solid fa-star-of-life"></i></span>
+                <span>PARCELAMENTO EM ATÉ 10X SEM JUROS <i class="fa-solid fa-star-of-life"></i></span>
+                <span>DESCONTOS NO PIX <i class="fa-solid fa-star-of-life"></i></span>
+                <span>LOJA 100% SEGURA <i class="fa-solid fa-star-of-life"></i></span>
+                <span>ATENDIMENTO VIA WHATSAPP <i class="fa-solid fa-star-of-life"></i></span>
+            </div>
+        </div>
+
+        <!-- Main Header -->
+        <div class="main-header">
+            <div class="container main-header-content">
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+                
+                <a href="#" class="logo">
+                    <img src="logo.png" alt="5M Perfumaria">
+                </a>
+
+                <div class="search-bar">
+                    <input type="text" placeholder="O que você está procurando?">
+                    <button class="search-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </div>
+
+                <div class="header-actions">
+                    <div class="account">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                        <div class="account-text">
+                            <span>Minha Conta</span>
+                            <div class="account-links">
+                                <a href="#">Entrar</a> / <a href="#">Cadastrar</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cart">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path><line x1="3" y1="6" x2="21" y2="6"></line><path d="M16 10a4 4 0 0 1-8 0"></path></svg>
+                        <span class="cart-count">0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation Menu -->
+        <nav class="nav-menu">
+            <div class="container">
+                <ul class="nav-list">
+                    <li class="nav-item has-dropdown">
+                        <a href="#">MARCAS</a>
+                        <div class="dropdown">
+                            <a href="#">BURBERRY</a>
+                            <a href="#">CALVIN KLEIN</a>
+                            <a href="#">CAROLINA HERRERA</a>
+                            <a href="#">CHLOE</a>
+                            <a href="#">NINA RICCI</a>
+                            <a href="#">DOLCE GABBANA</a>
+                            <a href="#">GIORGIO ARMANI</a>
+                            <a href="#">GIVENCHY</a>
+                            <a href="#">HUGO BOSS</a>
+                        </div>
+                    </li>
+                    <li class="nav-item has-dropdown">
+                        <a href="#">PERFUMES</a>
+                        <div class="dropdown">
+                            <a href="#">Feminino</a>
+                            <a href="#">Masculino</a>
+                            <a href="#">Unissex</a>
+                            <a href="#">Perfumes Árabes</a>
+                            <a href="#">Perfumes florais</a>
+                        </div>
+                    </li>
+                    <li class="nav-item"><a href="#">CUIDADOS PESSOAIS</a></li>
+                    <li class="nav-item"><a href="#">CABELOS</a></li>
+                    <li class="nav-item"><a href="#">MAQUIAGEM</a></li>
+                    <li class="nav-item"><a href="#">SKINCARE</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Banner Section -->
+        <section class="hero-banner">
+            <div class="carousel-container" id="banner-carousel">
+                <div class="carousel-slide active">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="https://images.tcdn.com.br/img/img_prod/1338886/1746722474_2460_adaptao_on_site_rab_mg_pure_jasmin_renner_bannerfooter_mobile_comcta_p5.jpg">
+                        <img src="https://images.tcdn.com.br/img/img_prod/1338886/1746712113_2460_banner_desktop_on_site_rab_mg_pure_jasmin_blz_desk_p2.png" alt="Banner 1">
+                    </picture>
+                </div>
+                <div class="carousel-slide">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="https://images.tcdn.com.br/img/img_prod/1338886/1746725650_2460_adaptao_ok_ch_vggelixir_epoca_mobile_v1_1.jpg">
+                        <img src="https://images.tcdn.com.br/img/img_prod/1338886/1746712114_2460_adaptao_onsite_ch_vggelixir_banner_bannerfooter_desk_v1.jpg" alt="Banner 2">
+                    </picture>
+                </div>
+                <div class="carousel-slide">
+                    <picture>
+                        <source media="(max-width: 768px)" srcset="https://images.tcdn.com.br/img/img_prod/1338886/1746722474_2600_nina-ricci_venus_renner-mobile_786x822_sem-cta_v2.jpg">
+                        <img src="https://images.tcdn.com.br/img/img_prod/1338886/1746712114_2600_nina-ricci_venus_renner-desktop_1920x650_v2.jpg" alt="Banner 3">
+                    </picture>
+                </div>
+                
+                <button class="carousel-btn prev"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
+                <button class="carousel-btn next"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
+                <div class="carousel-dots"></div>
+            </div>
+        </section>
+
+        <!-- Promotional Marquee Section -->
+        <section class="promo-marquee marquee-container">
+            <div class="marquee-content big-marquee">
+                <span>OFERTA ESPECIAL <span class="outline">ATÉ 50% OFF</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>PERFUMES PREMIUM <span class="outline">NOVIDADES TODO DIA</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>OFERTA ESPECIAL <span class="outline">ATÉ 50% OFF</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>PERFUMES PREMIUM <span class="outline">NOVIDADES TODO DIA</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>OFERTA ESPECIAL <span class="outline">ATÉ 50% OFF</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>PERFUMES PREMIUM <span class="outline">NOVIDADES TODO DIA</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>OFERTA ESPECIAL <span class="outline">ATÉ 50% OFF</span> <i class="fa-solid fa-star-of-life"></i></span>
+                <span>PERFUMES PREMIUM <span class="outline">NOVIDADES TODO DIA</span> <i class="fa-solid fa-star-of-life"></i></span>
+            </div>
+        </section>
+
+        <!-- Differentials Section -->
+        <section class="differentials">
+            <div class="container">
+                <div class="diff-grid">
+                    <div class="diff-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"></rect><line x1="1" y1="10" x2="23" y2="10"></line></svg>
+                        <div class="diff-text">
+                            <strong>Parcelamento</strong>
+                            <p>em até 10x sem juros no cartão</p>
+                        </div>
+                    </div>
+                    <div class="diff-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                        <div class="diff-text">
+                            <strong>Entrega rápida</strong>
+                            <p>para todo o Brasil</p>
+                        </div>
+                    </div>
+                    <div class="diff-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 12H16c-.7 2-2 3-4 3s-3.3-1-4-3H2.5"/><path d="M5.5 5.1L2 12v6c0 1.1.9 2 2 2h16a2 2 0 002-2v-6l-3.5-6.9A2 2 0 0017 4h-10c-.8 0-1.5.4-1.9 1.1z"/></svg>
+                        <div class="diff-text">
+                            <strong>Descontos</strong>
+                            <p>no pix ou boleto</p>
+                        </div>
+                    </div>
+                    <div class="diff-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><polyline points="9 12 11 14 15 10"></polyline></svg>
+                        <div class="diff-text">
+                            <strong>Loja 100% segura</strong>
+                            <p>compre com tranquilidade</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Banners Section -->
+        <section class="highlight-banners">
+            <div class="container">
+                <div class="banners-grid">
+                    <a href="#" class="banner-link"><img src="https://images.tcdn.com.br/img/img_prod/1338886/1746823180_jpg-fd-md-2025_sjp-42653_etail-still-life-mdfd-2025.jpg" alt="Scandal Banner"></a>
+                    <a href="#" class="banner-link"><img src="https://images.tcdn.com.br/img/img_prod/1338886/1729708629_amber_rouge_amber_rouge_orientica_-_pesquisa_google_-_google_chrome.jpg" alt="Orientica Banner"></a>
+                    <a href="#" class="banner-link"><img src="https://images.tcdn.com.br/img/img_prod/1338886/1746823460_2601_divine25_jpg_onsite_renner_bannerfooter_mobile_02_1.jpg" alt="Divine Banner"></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Showcase Section -->
+        <section class="showcase">
+            <div class="container">
+                <h2 class="section-title">Destaques</h2>
+                
+                <div class="product-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/good_girl_blush_elixir_f30_edp_100084_1_921ee271a07eaf38a125b90fa8ab5fd3.jpg" class="primary-img" alt="Product">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/good_girl_blush_elixir_f30_edp_100084_2_398523075cb8d48fa8cfb45c49c35a64.jpg" class="secondary-img" alt="Product Hover">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Perfume Good Girl Blush Elixir Feminino Eau de Parfum - Carolina Herrera</h3>
+                            <p class="product-out-of-stock">Produto indisponível</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/perfume_la_vie_est_belle_intensement_feminino_eau_de_parfum_lancome_1000128_1_82063191432b36d5abdc6a3a61263bd8.jpg" class="primary-img" alt="Product">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/perfume_la_vie_est_belle_intensement_feminino_eau_de_parfum_lancome_1000128_2_9b0667d562e1d891f7f62cfd0aaa603e.jpg" class="secondary-img" alt="Product Hover">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Perfume La Vie Est Belle Intensement Feminino Eau de Parfum - Lâncome</h3>
+                            <p class="product-out-of-stock">Produto indisponível</p>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/my_way_f50_edp_1000163_1_8788582c318da20551d0c806572eb8f7.jpg" class="primary-img" alt="Product">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/my_way_f50_edp_1000163_2_0c37e557803e1bda3851564e9ed8f251.jpg" class="secondary-img" alt="Product Hover">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Perfume My Way Feminino Eau de Parfum - Giorgio Armani</h3>
+                            <div class="product-price">
+                                <span class="price-strikethrough">R$ 489,00</span>
+                                <span class="price-discounted">R$ 464,55 <small>à vista</small></span>
+                                <span class="price-installments">ou 10x de <strong>R$ 48,90</strong> Sem juros</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/perfume_feminino_very_good_girl_elixir_eau_de_parfum_carolina_herrera_10000199_1_8dbf3345c5a83834adda439391d49839.jpg" class="primary-img" alt="Product">
+                            <img src="https://images.tcdn.com.br/img/img_prod/1338886/perfume_feminino_very_good_girl_elixir_eau_de_parfum_carolina_herrera_10000199_2_ad76384413e5bd0d0236ae602d8422a5.png" class="secondary-img" alt="Product Hover">
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Perfume Feminino Very Good Girl elixir Eau de Parfum - Carolina Herrera</h3>
+                            <div class="product-price">
+                                <span class="price-strikethrough">R$ 549,00</span>
+                                <span class="price-discounted">R$ 521,55 <small>à vista</small></span>
+                                <span class="price-installments">ou 10x de <strong>R$ 54,90</strong> Sem juros</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <img src="logo.png" alt="5M Perfumaria" class="footer-logo">
+                    <p><i class="fa-solid fa-gem"></i> Perfumes e cosméticos premium</p>
+                    <p>Por @moemanunes23</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Institucional</h4>
+                    <ul>
+                        <li><a href="#">Quem Somos</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Atendimento e Unidades</h4>
+                    <p><i class="fa-solid fa-location-dot"></i> Unidade Aruanã</p>
+                    <p><i class="fa-solid fa-location-dot"></i> Unidade Goiânia</p>
+                    <p>Mega lojas anhanguera, Goiânia, Brazil 74503100</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 5M Perfumaria. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
